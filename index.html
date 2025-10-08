@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Documentation</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header>CSS Documentation</header>
+    <ul>
+      <li><a class="nav-link" href="#introduction">Introduction</a></li>
+      <li><a class="nav-link" href="#what_you_should_already_know">What you should already know</a></li>
+      <li><a class="nav-link" href="#syntax_and_selectors">Syntax & Selectors</a></li>
+      <li><a class="nav-link" href="#box_model">Box Model</a></li>
+      <li><a class="nav-link" href="#colors_and_backgrounds">Colors & Backgrounds</a></li>
+      <li><a class="nav-link" href="#text_and_fonts">Text & Fonts</a></li>
+      <li><a class="nav-link" href="#layout">Layout</a></li>
+      <li><a class="nav-link" href="#responsive_design">Responsive Design</a></li>
+      <li><a class="nav-link" href="#reference">Reference</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="introduction">
+      <header><h2>Introduction</h2></header>
+      <p>
+        CSS (Cascading Style Sheets) is a stylesheet language used to control the presentation of HTML elements. It allows developers to apply styles such as colors, layouts, and fonts to make web pages visually appealing and user-friendly.
+      </p>
+      <p>
+        CSS separates the content (HTML) from the presentation, making web development cleaner and easier to maintain.
+      </p>
+    </section>
+
+    <section class="main-section" id="what_you_should_already_know">
+      <header><h2>What you should already know</h2></header>
+      <ul>
+        <li>Basic understanding of HTML structure</li>
+        <li>Ability to edit text files using a code editor</li>
+        <li>Familiarity with using a web browser</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="syntax_and_selectors">
+      <header><h2>Syntax & Selectors</h2></header>
+      <p>CSS is made up of rules that target HTML elements. Each rule has a selector and a declaration block:</p>
+      <pre><code>
+selector {
+  property: value;
+}
+      </code></pre>
+      <p>For example, to make all paragraphs red:</p>
+      <pre><code>
+p {
+  color: red;
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="box_model">
+      <header><h2>Box Model</h2></header>
+      <p>Every HTML element is considered a box, consisting of four areas:</p>
+      <ul>
+        <li><strong>Content</strong>: The actual text or image.</li>
+        <li><strong>Padding</strong>: Space between the content and the border.</li>
+        <li><strong>Border</strong>: A line around the padding.</li>
+        <li><strong>Margin</strong>: Space outside the border.</li>
+      </ul>
+      <pre><code>
+div {
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid black;
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="colors_and_backgrounds">
+      <header><h2>Colors & Backgrounds</h2></header>
+      <p>CSS provides various ways to set colors:</p>
+      <pre><code>
+/* Named color */
+h1 {
+  color: blue;
+}
+
+/* Hex value */
+p {
+  color: #ff0000;
+}
+
+/* RGB */
+div {
+  background-color: rgb(0, 255, 0);
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="text_and_fonts">
+      <header><h2>Text & Fonts</h2></header>
+      <p>You can style text and choose fonts using properties like:</p>
+      <pre><code>
+p {
+  font-family: 'Arial', sans-serif;
+  font-size: 18px;
+  text-align: center;
+  font-weight: bold;
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="layout">
+      <header><h2>Layout</h2></header>
+      <p>CSS offers different techniques to create layouts:</p>
+      <ul>
+        <li><strong>Float</strong> – Traditional layout method.</li>
+        <li><strong>Flexbox</strong> – 1D layout model for aligning items in a row or column.</li>
+        <li><strong>Grid</strong> – 2D layout model for complex designs.</li>
+      </ul>
+      <pre><code>
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="responsive_design">
+      <header><h2>Responsive Design</h2></header>
+      <p>Responsive design ensures websites look good on all devices. CSS uses media queries to apply different styles based on screen size:</p>
+      <pre><code>
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+      </code></pre>
+    </section>
+
+    <section class="main-section" id="reference">
+      <header><h2>Reference</h2></header>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN Web Docs - CSS</a></li>
+        <li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools CSS Tutorial</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
